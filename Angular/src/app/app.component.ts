@@ -1,17 +1,16 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { Component } from '@angular/core';
 import DataSource from 'devextreme/data/data_source';
 import ArrayStore from 'devextreme/data/array_store';
-import { DxAutocompleteTypes } from 'devextreme-angular/ui/autocomplete';
+import { DxAutocompleteModule } from 'devextreme-angular';
+import type { DxAutocompleteTypes } from 'devextreme-angular/ui/autocomplete';
 import { Service, Task } from './app.service';
 
-import { DxAutocompleteModule } from 'devextreme-angular';
 
 @Component({
     selector: 'app-root',
     imports: [DxAutocompleteModule],
     templateUrl: './app.component.html',
     styleUrls: ['./app.component.scss'],
-    changeDetection: ChangeDetectionStrategy.Eager,
     providers: [Service],
 })
 
